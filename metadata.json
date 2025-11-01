@@ -1,0 +1,7 @@
+{
+  "name": "City Car Service",
+  "description": "A comprehensive web application for customers to book car services and for admins to manage appointments. Features include service history, garage locator, and reviews.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
